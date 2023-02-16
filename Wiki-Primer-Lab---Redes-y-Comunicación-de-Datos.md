@@ -6,7 +6,11 @@ Para crear la red se utilizó Packet Tracer, el programa de Cisco para la simula
 
 ## Caracteristicas de la red creada
 
-Arquitectura: Client-Server
-Servicios: Escalabilidad, entre otros
-Modelos: Modelo TCP/IP
-Protocolos: IP, Wifi, DHCP, DNS
+#### Arquitectura: 
+Client-Server
+#### Servicios: 
+Escalabilidad, entre otros
+#### Modelos: 
+Modelo TCP/IP
+#### Protocolos: 
+IP, Wifi, DHCP, DNS
