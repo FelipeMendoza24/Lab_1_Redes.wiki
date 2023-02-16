@@ -1,2 +1,12 @@
-# Introducción
+## Introducción
 En esta Wiki se describirá y explicará la creación de una red creada en Packet Tracer para que Carlos Ronaldo y sus familiares puedan navegar por la página Web cisco.com, desde su casa, desde sus computadores personales y teléfonos celulares.
+
+##Construcción de la red
+Para crear la red se utilizó Packet Tracer, el programa de Cisco para la simulación de redes. En un documento en blanco se añadieron varios dispositivos, primero los que utilizaría Carlos Ronaldo y su familia, como una PC, dos computadores portátiles y tres celulares inteligentes, para luego añadir los dispositivos que permitieran la conexión a internet, como el Modem, el Router inalámbrico (WRT300N), la nube(PT-Cloud) y el servidor. El PC se conectó desde su puerto de FastEthernet a través de un cable de cobre de conexión directa al puerto Ethernet1 del router, a diferencia de  los computadores portátiles y los celulares que se conectaron al router de forma inalámbrica, con de Wifi. El router utilizó su puerto internet para conectase al puerto 1 del modem con otro cable de cobre de conexión directa, mientras que la conexión del modem a través del puerto 1 fue con un cable coaxial hasta el puerto Ethernet de la nube. Finalmente, en el puerto Ethernet 6 de la nube se conectó un cable de cobre de conexión directa para la conexión del puerto FastEthernet del servidor. Después de realizar las conexiones de los dispositivos, se continuo con la configuración de estos, empezando por el router inalámbrico. Para realizar esta configuración fue necesario entrar a la pestaña “GUI” y luego “Wireless” para cambiar el nombre de la red, la cual se renombro como CasaCarlos, para efectos realistas. En la pestaña Setup, se habilito el DHCP Server, dejando los datos puestos por default, pero agregando una nueva Static DNS, poniendo una IP aleatoria (205.55.221.201). Luego se configuró los computadores portátiles, y se tuvo que cambiar el módulo de Ethernet a uno inalámbrico, WPC300N. En la pestaña de Desktop de estos se selecciona la opción de Wireless PC/Connect y se selecciona la red antes creada (CasaCarlos) y se guarda para finalizar la conexión de los portátiles. Pasando ahora a la configuración del PC, en la pestaña desktop de esta, se seleccionó la opción de IP Configuration y se habilita DHCP, para que este adquiera una IP. Para la conexión de los smartphones, en la pestaña de cada uno de config, en Wireless0, se cambia el “default” de SSID a CasaCarlos y ahí se crea su conexión inalámbrica con el router.
+
+## Caracteristicas de la red creada
+
+Arquitectura: Client-Server
+Servicios: Escalabilidad, entre otros
+Modelos: Modelo TCP/IP
+Protocolos: IP, Wifi, DHCP, DNS
