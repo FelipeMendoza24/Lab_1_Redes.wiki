@@ -6,11 +6,19 @@ Para crear la red se utilizó Packet Tracer, el programa de Cisco para la simula
 
 ## Caracteristicas de la red creada
 
-#### Arquitectura: 
+### Elementos de red:
+* Host: PC, laptops, celulares.
+* Sistema intermediario: Modem, router inalámbrico. 
+* Enlaces: cable de cobre de conexión directa y cable coaxial. 
+### Tipos de redes:
+En este caso contamos con una red de área local (LAN), el cual trabaja con un medio guiado el cual enlaza los dispositivos mediante un sistema físico de cables: en este caso un cable coaxial, y cables de conexión directa de Ethernet.
+### Topología de red: 
+La topología empleada fue la red en estrella, ya que los dispositivos están conectados a un sistema intermediario, o un switch, central.
+### Arquitectura: 
 Client-Server
-#### Servicios: 
+### Servicios: 
 Escalabilidad, entre otros
-#### Modelos: 
+### Modelos: 
 Modelo TCP/IP
-#### Protocolos: 
+### Protocolos: 
 IP, Wifi, DHCP, DNS
