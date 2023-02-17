@@ -22,3 +22,11 @@ Escalabilidad, entre otros
 Modelo TCP/IP
 ### Protocolos: 
 IP, Wifi, DHCP, DNS
+
+## Conclusiones:
+
+En conclusión, al utilizar internet de una forma tan cotidiana como se hace hoy en día, se tiene la creencia que este movimiento de datos es fácil y rápido de hacer, pero al hacer el ejercicio de crear una red domestica para navegar por una página, fue posible evidenciar la complejidad de estas acciones, pues se requieren de varios dispositivos y la configuración de todos estos. Adicionalmente, en este ejercicio se reforzaron los temas vistos en clase y se pusieron en práctica, de manera simulada, pero en una utilización más cotidiana, facilitando su comprensión. Finalmente, la realización de esta wiki, fortaleció aún más lo realizado en el laboratorio, pues se tuvo que profundizar más en cada paso hecho y en qué características de la red estaban presentes.
+
+## Desafíos encontrados:
+
+El primer desafío que se encontró fue la creación del DNS, pues no se tenia claro si este número podía o no ser aleatorio. El segundo desafío encontrado, fue la definición de servicios de nuestra red, pues no se tiene la experiencia en las redes para poder definir si esta presta un buen servicio de confiabilidad, disponibilidad, escalabilidad, etc. Finalmente, el ultimo desafío encontrado fue crear la Wiki de forma estética y práctica, ya que no se contaba con experiencia previa.
