@@ -14,7 +14,8 @@ Después de realizar las conexiones de los dispositivos, se continuo con la conf
 Ahora para configurar la nube de internet, se tuvo que instalar dos módulos: el módulo PT-CLOUD-NM-1CX, y el módulo PT-CLOUD-NM-1CFE. El primer módulo es para el servicio del cable modem, y el segundo para la conexión de cable Ethernet. Después de instalar los módulos, se debe configurar el tipo de proveedor (utilizando la interfaz de Ethernet y el tipo de proveedor es cable), y así escoger el puerto de origen (Coaxial) y el puerto de destino (Ethernet). Después de esto se configuro el servidor. Para esto se enciende el servidor DHCP, y se le asigna la puerta de enlace predeterminada y el servidor DNS que se definio en el router (205.55.221.201), también se determinó la IP, la máscara subred y el número máximo de usuarios. Ahora, para el servidor DNS, se nombró como servidor Cisco.com, con dirección  205.55.221.201, con un tipo de registro A. Adicionalmente, en la interfaz FastEthernet se configuró la IP y la máscara subred en el servidor Cisco.com.
 ####
 Por último, se debe verificar la conectividad a la PC, entrando a su navegador web y buscando la página anteriormente creada. Este paso se realiza con los computadores portátiles y los smartphones. Y para finalizar, se utiliza el comando “ping cisco.com” para verificar la conectividad con el servidor, completando el reto del laboratorio.
-
+####
+Adicionalmente es importante mencionar que se realizo una parte fisica, que en terminos de funcionalidad no afecta significativamente pero se realizo para una mejor aproximación de lo que sería un caso de la vida real. Donde se creo la ciudad de San Francisco con sus oficinas para ubicar los servidores donde se alojo la pagina de cisco.com y la ciudad de Bogotá donde estaría ubicado Carlos y su familia. 
 ## Caracteristicas de la red creada
 
 ### Elementos de red:
@@ -41,3 +42,23 @@ En conclusión, al utilizar internet de una forma tan cotidiana como se hace hoy
 ## Desafíos encontrados:
 
 El primer desafío que se encontró fue la creación del DNS, pues no se tenia claro si este número podía o no ser aleatorio. El segundo desafío encontrado, fue la definición de servicios de nuestra red, pues no se tiene la experiencia en las redes para poder definir si esta presta un buen servicio de confiabilidad, disponibilidad, escalabilidad, etc. Finalmente, el ultimo desafío encontrado fue crear la Wiki de forma estética y práctica, ya que no se contaba con experiencia previa.
+
+## Referencias:
+
+S. Culoccioni. "Diseño y simulación de redes con Cisco Packet Tracer". Solvetic. [https://www.solvetic.com/tutoriales/article/1677-diseño-y-simulación-de-redes-con-cisco-packet-tracer/](https://www.solvetic.com/tutoriales/article/1677-dise%C3%B1o-y-simulaci%C3%B3n-de-redes-con-cisco-packet-tracer/) (accedido el 17 de febrero de 2023).
+
+Techquickie. Routers vs. Switches vs. Access Points - And More. (27 de enero de 2017). Accedido el 17 de febrero de 2023. [Video en línea]. Disponible: https://www.youtube.com/watch?v=Vc16CCAAz7Q
+
+PowerCert Animated Videos. Hub, Switch, & Router Explained - What's the difference? (24 de marzo de 2017). Accedido el 17 de febrero de 2023. [Video en línea]. Disponible: https://www.youtube.com/watch?v=1z0ULvg_pW8
+
+PowerCert Animated Videos. Modem vs Router - What's the difference? (6 de marzo de 2018). Accedido el 17 de febrero de 2023. [Video en línea]. Disponible: https://www.youtube.com/watch?v=Mad4kQ5835Y
+
+Yuria WorkShops. Packet Tracer Configuración de una Red Sencilla. (25 de noviembre de 2016). Accedido el 17 de febrero de 2023. [Video en línea]. Disponible: https://www.youtube.com/watch?v=5jVN4sHllq0
+
+CARLOS ALEJANDRO FLORES HILAZACA. 1125 - CREAR UNA RED SIMPLE CON PACKET TRACER. (19 de abril de 2020). Accedido el 17 de febrero de 2023. [Video en línea]. Disponible: https://www.youtube.com/watch?v=FA0D6bQjPg4
+
+Microsoft. "Protocolo de configuración dinámica de host (DHCP)". Microsoft Learn: Build skills that open doors in your career. https://learn.microsoft.com/es-es/windows-server/networking/technologies/dhcp/dhcp-top (accedido el 17 de febrero de 2023).
+
+J. Bogna. "What Is DNS? Everything You Need to Know About the Web's Phone Book". PCMAG. https://www.pcmag.com/how-to/what-is-dns-how-it-works-domain-name-system (accedido el 17 de febrero de 2023).
+
+Eye on Tech. What is TCP/IP and How Does It Work? (14 de noviembre de 2019). Accedido el 17 de febrero de 2023. [Video en línea]. Disponible: https://www.youtube.com/watch?v=614QGgw_FA4
